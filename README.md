@@ -1,8 +1,21 @@
 # RB-Y1 SmolVLA: 현재 EE 관측·EE 행동·FP32-master
 
 기본 실습 환경에서 학습·평가한 최신 실험의 공유본입니다. 최종 모델 1개,
-변경 코드, 학습 설정, 수치 데이터와 메타정보, 평가 결과를 포함합니다.
-학습 카메라 영상과 중간 체크포인트, optimizer 상태는 포함하지 않습니다.
+변경 코드, 학습 설정, 수치 데이터와 메타정보, 학습 카메라 영상, 평가 결과를 포함합니다.
+학습 영상은 원본 500개 시연의 카메라 3대 영상으로, MP4 20개·약 3.92GB입니다.
+중간 체크포인트와 optimizer 상태는 포함하지 않습니다.
+
+## 내려받기
+
+모델 가중치와 학습 영상은 Git LFS로 저장합니다. Git LFS를 설치한 뒤 내려받으세요.
+이미 저장소를 받았다면 해당 폴더에서 `git pull`과 `git lfs pull`을 실행하면 됩니다.
+
+```bash
+git lfs install
+git clone https://github.com/kwongeunwoo/Robotics_Simulation_Assignment3_data.git
+cd Robotics_Simulation_Assignment3_data
+git lfs pull
+```
 
 ## 변경한 내용
 
@@ -54,16 +67,16 @@ bash run.sh eval-all
 
 ## 같은 조건으로 재학습
 
-`data/dataset`에는 수치 데이터와 메타정보만 있습니다. 재학습하려면 **이 500개 시연에
-정확히 대응하는 원본 카메라 영상**이 필요합니다. 다른 500개 시연의 영상으로
-대체하면 수치 데이터와 영상이 맞지 않습니다. 원본 merged 데이터의 `videos` 폴더를 지정하세요.
+`data/dataset/videos`에 수치 데이터와 정확히 대응하는 원본 학습 영상이 포함되어 있습니다.
+아래 명령은 포함된 영상을 사용합니다. 다른 위치에 같은 영상을 보관했다면
+두 번째 인자로 해당 `videos` 폴더를 지정할 수도 있습니다.
 
 ```bash
-bash run.sh prepare "$HOME/datasets/vla_lab/merged/RBY1-T1-T10-Oracle/videos"
-bash run.sh train "$HOME/datasets/vla_lab/merged/RBY1-T1-T10-Oracle/videos"
+bash run.sh prepare
+bash run.sh train
 ```
 
-원본 영상의 파일 경로와 크기를 대조한 후 링크를 만들고, 로컬 HF 캐시의
+원본 영상의 파일 경로와 크기를 대조한 후, 외부 영상을 지정한 경우에만 링크를 만듭니다. 로컬 HF 캐시의
 `lerobot/smolvla_base`에서 34차원 입력 초기 모델을 재생성합니다. 최초 16개 입력의
 가중치를 유지하고 새 EE 입력 가중치는 0으로 초기화합니다. 재학습 모델은
 `runs/training/`에 저장하며, 공유된 최종 모델을 덮어쓰지 않습니다.

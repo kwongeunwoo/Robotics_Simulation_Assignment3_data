@@ -27,7 +27,7 @@ case "${1:-}" in
     ./run_python.sh vla_lab/scripts/failure_analysis.py --eval "$bundle/runs/evaluation"
     ;;
   prepare|train)
-    videos="${2:?Usage: bash run.sh prepare|train /path/to/original/merged/videos}"
+    videos="${2:-$bundle/data/dataset/videos}"
     ./run_python.sh "$bundle/prepare_training.py" --videos "$videos"
     if [[ "$1" == train ]]; then
       ./run_python.sh vla_lab/scripts/vram_monitor.py --out "$bundle/work/training_vram.csv" -- \
@@ -35,5 +35,5 @@ case "${1:-}" in
         "--config_path=$bundle/work/training_config.json"
     fi
     ;;
-  *) printf 'Usage: bash run.sh {check|eval TASK [episodes]|eval-all|prepare VIDEOS|train VIDEOS}\n' >&2; exit 2 ;;
+  *) printf 'Usage: bash run.sh {check|eval TASK [episodes]|eval-all|prepare [VIDEOS]|train [VIDEOS]}\n' >&2; exit 2 ;;
 esac

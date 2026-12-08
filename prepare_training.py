@@ -1,4 +1,4 @@
-"""Check the share bundle, attach the matching original videos, and prepare retraining."""
+"""Check the share bundle and its original camera videos, then prepare retraining."""
 import argparse
 import json
 from pathlib import Path
@@ -7,6 +7,17 @@ import sys
 ROOT = Path(__file__).resolve().parent
 sys.path[:0] = [str(ROOT / "code/RBY1_SmolVLA_상대위치/object_tracking"),
                 str(ROOT / "code/RBY1_SmolVLA_상대위치")]
+
+
+def check_videos(videos):
+    videos = videos.expanduser().resolve(strict=True)
+    expected = json.loads((ROOT / "configs/video_files.json").read_text())
+    for name, size in expected.items():
+        path = videos / name
+        if not path.is_file() or path.stat().st_size != size:
+            raise ValueError(f"The matching training video is missing or has a different size (run git lfs pull): {path}")
+    print(f"PASS: {len(expected)} original camera videos, {sum(expected.values()):,} bytes.")
+    return videos
 
 
 def check():
@@ -42,24 +53,22 @@ def check():
         for step in json.loads((model / name).read_text())["steps"]:
             if step.get("state_file"):
                 assert (model / step["state_file"]).is_file()
+    if (dataset / "videos").exists():
+        check_videos(dataset / "videos")
     print("PASS: 500 demos, state34/action20, current-EE FK, model and normalizer files; CPU only.")
 
 
 def prepare(videos):
     from prepare_ee_state import prepare_base
 
-    videos = videos.expanduser().resolve(strict=True)
-    expected = json.loads((ROOT / "configs/video_files.json").read_text())
-    for name, size in expected.items():
-        path = videos / name
-        if not path.is_file() or path.stat().st_size != size:
-            raise ValueError(f"The original matching training video is missing or has a different size: {path}")
+    videos = check_videos(videos)
     link = ROOT / "data/dataset/videos"
     if link.is_symlink():
         if link.resolve() != videos:
             raise ValueError(f"Existing videos link points elsewhere: {link}")
     elif link.exists():
-        raise FileExistsError(link)
+        if link.resolve() != videos:
+            raise FileExistsError(link)
     else:
         link.symlink_to(videos, target_is_directory=True)
     work = ROOT / "work"
@@ -72,7 +81,7 @@ def prepare(videos):
     config["policy"]["pretrained_path"] = str(base)
     config["output_dir"] = str(ROOT / "runs/training")
     (work / "training_config.json").write_text(json.dumps(config, ensure_ascii=False, indent=2) + "\n")
-    print("Prepared original-video link, SmolVLA initialization, and portable training configuration.")
+    print("Prepared original camera videos, SmolVLA initialization, and portable training configuration.")
 
 
 if __name__ == "__main__":
