@@ -1,0 +1,372 @@
+{
+  "tasks": [
+    {
+      "task": "T1",
+      "baseline": {
+        "episodes": 50,
+        "successes": 42,
+        "complete": true,
+        "rate_percent": 84.0
+      },
+      "baseline_lpf": {
+        "episodes": 50,
+        "successes": 48,
+        "complete": true,
+        "rate_percent": 96.0
+      },
+      "ee22": {
+        "episodes": 50,
+        "successes": 49,
+        "complete": true,
+        "rate_percent": 98.0
+      },
+      "ee40": {
+        "episodes": 50,
+        "successes": 49,
+        "complete": true,
+        "rate_percent": 98.0
+      },
+      "current": {
+        "episodes": 50,
+        "successes": 50,
+        "complete": true,
+        "rate_percent": 100.0
+      }
+    },
+    {
+      "task": "T2",
+      "baseline": {
+        "episodes": 50,
+        "successes": 32,
+        "complete": true,
+        "rate_percent": 64.0
+      },
+      "baseline_lpf": {
+        "episodes": 50,
+        "successes": 33,
+        "complete": true,
+        "rate_percent": 66.0
+      },
+      "ee22": {
+        "episodes": 50,
+        "successes": 32,
+        "complete": true,
+        "rate_percent": 64.0
+      },
+      "ee40": {
+        "episodes": 50,
+        "successes": 38,
+        "complete": true,
+        "rate_percent": 76.0
+      },
+      "current": {
+        "episodes": 50,
+        "successes": 38,
+        "complete": true,
+        "rate_percent": 76.0
+      }
+    },
+    {
+      "task": "T3",
+      "baseline": {
+        "episodes": 50,
+        "successes": 9,
+        "complete": true,
+        "rate_percent": 18.0
+      },
+      "baseline_lpf": {
+        "episodes": 50,
+        "successes": 17,
+        "complete": true,
+        "rate_percent": 34.0
+      },
+      "ee22": {
+        "episodes": 50,
+        "successes": 23,
+        "complete": true,
+        "rate_percent": 46.0
+      },
+      "ee40": {
+        "episodes": 50,
+        "successes": 24,
+        "complete": true,
+        "rate_percent": 48.0
+      },
+      "current": {
+        "episodes": 50,
+        "successes": 19,
+        "complete": true,
+        "rate_percent": 38.0
+      }
+    },
+    {
+      "task": "T4",
+      "baseline": {
+        "episodes": 50,
+        "successes": 29,
+        "complete": true,
+        "rate_percent": 58.0
+      },
+      "baseline_lpf": {
+        "episodes": 50,
+        "successes": 30,
+        "complete": true,
+        "rate_percent": 60.0
+      },
+      "ee22": {
+        "episodes": 50,
+        "successes": 46,
+        "complete": true,
+        "rate_percent": 92.0
+      },
+      "ee40": {
+        "episodes": 50,
+        "successes": 49,
+        "complete": true,
+        "rate_percent": 98.0
+      },
+      "current": {
+        "episodes": 50,
+        "successes": 50,
+        "complete": true,
+        "rate_percent": 100.0
+      }
+    },
+    {
+      "task": "T5",
+      "baseline": {
+        "episodes": 50,
+        "successes": 44,
+        "complete": true,
+        "rate_percent": 88.0
+      },
+      "baseline_lpf": {
+        "episodes": 50,
+        "successes": 43,
+        "complete": true,
+        "rate_percent": 86.0
+      },
+      "ee22": {
+        "episodes": 45,
+        "successes": 34,
+        "complete": false,
+        "rate_percent": 75.55555555555556
+      },
+      "ee40": {
+        "episodes": 50,
+        "successes": 44,
+        "complete": true,
+        "rate_percent": 88.0
+      },
+      "current": {
+        "episodes": 50,
+        "successes": 43,
+        "complete": true,
+        "rate_percent": 86.0
+      }
+    },
+    {
+      "task": "T6",
+      "baseline": {
+        "episodes": 50,
+        "successes": 50,
+        "complete": true,
+        "rate_percent": 100.0
+      },
+      "baseline_lpf": {
+        "episodes": 50,
+        "successes": 49,
+        "complete": true,
+        "rate_percent": 98.0
+      },
+      "ee22": {
+        "episodes": 0,
+        "successes": 0,
+        "complete": false,
+        "rate_percent": null
+      },
+      "ee40": {
+        "episodes": 50,
+        "successes": 50,
+        "complete": true,
+        "rate_percent": 100.0
+      },
+      "current": {
+        "episodes": 50,
+        "successes": 50,
+        "complete": true,
+        "rate_percent": 100.0
+      }
+    },
+    {
+      "task": "T7",
+      "baseline": {
+        "episodes": 50,
+        "successes": 8,
+        "complete": true,
+        "rate_percent": 16.0
+      },
+      "baseline_lpf": {
+        "episodes": 50,
+        "successes": 22,
+        "complete": true,
+        "rate_percent": 44.0
+      },
+      "ee22": {
+        "episodes": 50,
+        "successes": 26,
+        "complete": true,
+        "rate_percent": 52.0
+      },
+      "ee40": {
+        "episodes": 50,
+        "successes": 24,
+        "complete": true,
+        "rate_percent": 48.0
+      },
+      "current": {
+        "episodes": 50,
+        "successes": 27,
+        "complete": true,
+        "rate_percent": 54.0
+      }
+    },
+    {
+      "task": "T8",
+      "baseline": {
+        "episodes": 50,
+        "successes": 40,
+        "complete": true,
+        "rate_percent": 80.0
+      },
+      "baseline_lpf": {
+        "episodes": 50,
+        "successes": 44,
+        "complete": true,
+        "rate_percent": 88.0
+      },
+      "ee22": {
+        "episodes": 0,
+        "successes": 0,
+        "complete": false,
+        "rate_percent": null
+      },
+      "ee40": {
+        "episodes": 50,
+        "successes": 46,
+        "complete": true,
+        "rate_percent": 92.0
+      },
+      "current": {
+        "episodes": 50,
+        "successes": 50,
+        "complete": true,
+        "rate_percent": 100.0
+      }
+    },
+    {
+      "task": "T9",
+      "baseline": {
+        "episodes": 50,
+        "successes": 26,
+        "complete": true,
+        "rate_percent": 52.0
+      },
+      "baseline_lpf": {
+        "episodes": 50,
+        "successes": 19,
+        "complete": true,
+        "rate_percent": 38.0
+      },
+      "ee22": {
+        "episodes": 0,
+        "successes": 0,
+        "complete": false,
+        "rate_percent": null
+      },
+      "ee40": {
+        "episodes": 50,
+        "successes": 20,
+        "complete": true,
+        "rate_percent": 40.0
+      },
+      "current": {
+        "episodes": 50,
+        "successes": 39,
+        "complete": true,
+        "rate_percent": 78.0
+      }
+    },
+    {
+      "task": "T10",
+      "baseline": {
+        "episodes": 50,
+        "successes": 9,
+        "complete": true,
+        "rate_percent": 18.0
+      },
+      "baseline_lpf": {
+        "episodes": 50,
+        "successes": 14,
+        "complete": true,
+        "rate_percent": 28.0
+      },
+      "ee22": {
+        "episodes": 0,
+        "successes": 0,
+        "complete": false,
+        "rate_percent": null
+      },
+      "ee40": {
+        "episodes": 50,
+        "successes": 0,
+        "complete": true,
+        "rate_percent": 0.0
+      },
+      "current": {
+        "episodes": 50,
+        "successes": 4,
+        "complete": true,
+        "rate_percent": 8.0
+      }
+    }
+  ],
+  "aggregate": {
+    "baseline": {
+      "complete": true,
+      "mean_percent": 57.8,
+      "std_across_tasks_percent": 29.76508021154991,
+      "successes": 289,
+      "episodes": 500
+    },
+    "baseline_lpf": {
+      "complete": true,
+      "mean_percent": 63.8,
+      "std_across_tasks_percent": 25.55699512853575,
+      "successes": 319,
+      "episodes": 500
+    },
+    "ee22": {
+      "complete": false,
+      "mean_percent": null,
+      "std_across_tasks_percent": null,
+      "successes": 210,
+      "episodes": 295
+    },
+    "ee40": {
+      "complete": true,
+      "mean_percent": 68.8,
+      "std_across_tasks_percent": 31.726329759365484,
+      "successes": 344,
+      "episodes": 500
+    },
+    "current": {
+      "complete": true,
+      "mean_percent": 74.0,
+      "std_across_tasks_percent": 29.866369046136157,
+      "successes": 370,
+      "episodes": 500
+    }
+  },
+  "note": "EE22 is partial. Means and population SDs are across ten task success rates, not across training seeds. State34+FP32 vs EE40 changes two factors."
+}

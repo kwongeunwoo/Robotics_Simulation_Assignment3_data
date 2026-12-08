@@ -1,0 +1,6 @@
+/work/
+/runs/
+/data/dataset/videos
+__pycache__/
+*.py[cod]
+*.zip

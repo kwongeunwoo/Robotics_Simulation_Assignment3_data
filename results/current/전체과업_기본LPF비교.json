@@ -1,0 +1,238 @@
+{
+  "rollouts": 500,
+  "aggregate": {
+    "baseline": {
+      "successes": 319,
+      "mean_percent": 63.8,
+      "std_across_tasks_percent": 25.55699512853575
+    },
+    "ee_state34_master_fp32": {
+      "successes": 370,
+      "mean_percent": 74.0,
+      "std_across_tasks_percent": 29.866369046136157
+    }
+  },
+  "tasks": {
+    "T1": {
+      "rollouts": 50,
+      "baseline": 48,
+      "gained": [
+        100001,
+        100013
+      ],
+      "lost": [],
+      "ee_state34_master_fp32": 50
+    },
+    "T2": {
+      "rollouts": 50,
+      "baseline": 33,
+      "gained": [
+        100011,
+        100018,
+        100024,
+        100030,
+        100034,
+        100046,
+        100047,
+        100049
+      ],
+      "lost": [
+        100041,
+        100043,
+        100045
+      ],
+      "ee_state34_master_fp32": 38
+    },
+    "T3": {
+      "rollouts": 50,
+      "baseline": 17,
+      "gained": [
+        100004,
+        100006,
+        100008,
+        100010,
+        100011,
+        100019,
+        100023,
+        100035,
+        100047,
+        100048
+      ],
+      "lost": [
+        100014,
+        100021,
+        100022,
+        100025,
+        100027,
+        100029,
+        100041,
+        100044
+      ],
+      "ee_state34_master_fp32": 19
+    },
+    "T4": {
+      "rollouts": 50,
+      "baseline": 30,
+      "gained": [
+        100002,
+        100007,
+        100009,
+        100012,
+        100013,
+        100014,
+        100016,
+        100020,
+        100022,
+        100025,
+        100027,
+        100029,
+        100030,
+        100034,
+        100035,
+        100037,
+        100040,
+        100043,
+        100045,
+        100047
+      ],
+      "lost": [],
+      "ee_state34_master_fp32": 50
+    },
+    "T5": {
+      "rollouts": 50,
+      "baseline": 43,
+      "gained": [
+        100004,
+        100011,
+        100024,
+        100039,
+        100044,
+        100046,
+        100048
+      ],
+      "lost": [
+        100001,
+        100005,
+        100021,
+        100030,
+        100038,
+        100043,
+        100047
+      ],
+      "ee_state34_master_fp32": 43
+    },
+    "T6": {
+      "rollouts": 50,
+      "baseline": 49,
+      "gained": [
+        100042
+      ],
+      "lost": [],
+      "ee_state34_master_fp32": 50
+    },
+    "T7": {
+      "rollouts": 50,
+      "baseline": 22,
+      "gained": [
+        100002,
+        100004,
+        100005,
+        100014,
+        100020,
+        100021,
+        100022,
+        100027,
+        100031,
+        100039,
+        100048
+      ],
+      "lost": [
+        100012,
+        100028,
+        100032,
+        100040,
+        100042,
+        100049
+      ],
+      "ee_state34_master_fp32": 27
+    },
+    "T8": {
+      "rollouts": 50,
+      "baseline": 44,
+      "gained": [
+        100002,
+        100010,
+        100027,
+        100032,
+        100039,
+        100047
+      ],
+      "lost": [],
+      "ee_state34_master_fp32": 50
+    },
+    "T9": {
+      "rollouts": 50,
+      "baseline": 19,
+      "gained": [
+        100000,
+        100001,
+        100003,
+        100007,
+        100008,
+        100009,
+        100014,
+        100017,
+        100021,
+        100023,
+        100024,
+        100026,
+        100027,
+        100028,
+        100030,
+        100033,
+        100035,
+        100037,
+        100041,
+        100043,
+        100044,
+        100046,
+        100047,
+        100049
+      ],
+      "lost": [
+        100018,
+        100031,
+        100034,
+        100042
+      ],
+      "ee_state34_master_fp32": 39
+    },
+    "T10": {
+      "rollouts": 50,
+      "baseline": 14,
+      "gained": [
+        100025
+      ],
+      "lost": [
+        100003,
+        100015,
+        100020,
+        100021,
+        100022,
+        100024,
+        100029,
+        100032,
+        100033,
+        100037,
+        100039
+      ],
+      "ee_state34_master_fp32": 4
+    }
+  },
+  "methods": {
+    "baseline": "arm_lowpass",
+    "ee_state34_master_fp32": "ee_target_lowpass"
+  },
+  "precision": "FP32 master weights and AdamW moments; frozen VLM compute dtype unchanged.",
+  "comparison_scope": "Combined state34/no-target-features and FP32-master method; not an isolated precision ablation."
+}

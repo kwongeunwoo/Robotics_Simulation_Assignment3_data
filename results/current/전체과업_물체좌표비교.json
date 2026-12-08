@@ -1,0 +1,222 @@
+{
+  "rollouts": 500,
+  "aggregate": {
+    "baseline": {
+      "successes": 339,
+      "mean_percent": 67.8,
+      "std_across_tasks_percent": 26.749953270987223
+    },
+    "ee_state34_master_fp32": {
+      "successes": 370,
+      "mean_percent": 74.0,
+      "std_across_tasks_percent": 29.866369046136157
+    }
+  },
+  "tasks": {
+    "T1": {
+      "rollouts": 50,
+      "baseline": 48,
+      "gained": [
+        100002,
+        100010
+      ],
+      "lost": [],
+      "ee_state34_master_fp32": 50
+    },
+    "T2": {
+      "rollouts": 50,
+      "baseline": 40,
+      "gained": [
+        100013,
+        100016,
+        100046,
+        100049
+      ],
+      "lost": [
+        100004,
+        100008,
+        100040,
+        100041,
+        100043,
+        100045
+      ],
+      "ee_state34_master_fp32": 38
+    },
+    "T3": {
+      "rollouts": 50,
+      "baseline": 19,
+      "gained": [
+        100004,
+        100005,
+        100011,
+        100023,
+        100024,
+        100048
+      ],
+      "lost": [
+        100000,
+        100016,
+        100022,
+        100028,
+        100030,
+        100037
+      ],
+      "ee_state34_master_fp32": 19
+    },
+    "T4": {
+      "rollouts": 50,
+      "baseline": 42,
+      "gained": [
+        100000,
+        100007,
+        100013,
+        100016,
+        100022,
+        100035,
+        100047,
+        100049
+      ],
+      "lost": [],
+      "ee_state34_master_fp32": 50
+    },
+    "T5": {
+      "rollouts": 50,
+      "baseline": 44,
+      "gained": [
+        100003,
+        100011,
+        100013,
+        100031,
+        100042,
+        100046
+      ],
+      "lost": [
+        100001,
+        100005,
+        100021,
+        100030,
+        100038,
+        100043,
+        100047
+      ],
+      "ee_state34_master_fp32": 43
+    },
+    "T6": {
+      "rollouts": 50,
+      "baseline": 49,
+      "gained": [
+        100018
+      ],
+      "lost": [],
+      "ee_state34_master_fp32": 50
+    },
+    "T7": {
+      "rollouts": 50,
+      "baseline": 15,
+      "gained": [
+        100002,
+        100004,
+        100006,
+        100008,
+        100010,
+        100013,
+        100016,
+        100017,
+        100020,
+        100021,
+        100022,
+        100031,
+        100039,
+        100041,
+        100043,
+        100045,
+        100048
+      ],
+      "lost": [
+        100001,
+        100007,
+        100012,
+        100025,
+        100046
+      ],
+      "ee_state34_master_fp32": 27
+    },
+    "T8": {
+      "rollouts": 50,
+      "baseline": 44,
+      "gained": [
+        100021,
+        100028,
+        100032,
+        100039,
+        100043,
+        100047
+      ],
+      "lost": [],
+      "ee_state34_master_fp32": 50
+    },
+    "T9": {
+      "rollouts": 50,
+      "baseline": 23,
+      "gained": [
+        100001,
+        100004,
+        100005,
+        100006,
+        100009,
+        100012,
+        100014,
+        100015,
+        100020,
+        100024,
+        100027,
+        100028,
+        100035,
+        100036,
+        100038,
+        100039,
+        100041,
+        100043,
+        100044,
+        100046
+      ],
+      "lost": [
+        100013,
+        100032,
+        100034,
+        100045
+      ],
+      "ee_state34_master_fp32": 39
+    },
+    "T10": {
+      "rollouts": 50,
+      "baseline": 15,
+      "gained": [
+        100025,
+        100042
+      ],
+      "lost": [
+        100006,
+        100008,
+        100010,
+        100014,
+        100017,
+        100022,
+        100023,
+        100028,
+        100030,
+        100033,
+        100045,
+        100048,
+        100049
+      ],
+      "ee_state34_master_fp32": 4
+    }
+  },
+  "methods": {
+    "baseline": "arm_lowpass",
+    "ee_state34_master_fp32": "ee_target_lowpass"
+  },
+  "precision": "FP32 master weights and AdamW moments; frozen VLM compute dtype unchanged.",
+  "comparison_scope": "Combined state34/no-target-features and FP32-master method; not an isolated precision ablation."
+}

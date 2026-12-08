@@ -1,0 +1,17 @@
+{
+  "source": "lerobot/smolvla_base",
+  "source_snapshot": "5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6",
+  "changed_tensor": "model.state_proj.weight",
+  "old_shape": [
+    960,
+    32
+  ],
+  "new_shape": [
+    960,
+    34
+  ],
+  "retained_active_columns": 16,
+  "new_observation_weights": "zero initialized",
+  "initial_projection_equivalent": true,
+  "other_weights_identical": true
+}

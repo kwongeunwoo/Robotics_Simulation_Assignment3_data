@@ -1,0 +1,61 @@
+{
+  "created_at": "2026-12-06T16:01:33.343465+09:00",
+  "status": "evaluation_complete",
+  "precision": "FP32 master weights and AdamW moments for trainable FP16/BF16 weights; frozen VLM dtype unchanged",
+  "activation_checkpointing": "non-reentrant full VLA training forward, preserve_rng_state=True; batch16 retained",
+  "reference_training_config": "$HOME/Downloads/PC 설정_v1.1/RBY1_SmolVLA_상대위치/EE_제어/현재EE관측_목표정보제외/training_config.json",
+  "config_changes": [
+    "output_dir"
+  ],
+  "state_dim": 34,
+  "action_dim": 20,
+  "demonstrations": 500,
+  "seed": 1000,
+  "steps": 25000,
+  "batch_size": 16,
+  "observation": "three RGB cameras, language, measured joints/grippers16, current dual EE18 from FK",
+  "goal_estimator_required": false,
+  "initialization": "$HOME/Downloads/PC 설정_v1.1/RBY1_SmolVLA_상대위치/EE_제어/현재EE관측_목표정보제외/smolvla_base_state34",
+  "dataset": "$HOME/Downloads/PC 설정_v1.1/RBY1_SmolVLA_상대위치/EE_제어/현재EE관측_목표정보제외/dataset",
+  "checkpoint_selection": "fixed final step 25000",
+  "evaluation": {
+    "tasks": [
+      "T7",
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6",
+      "T8",
+      "T9",
+      "T10"
+    ],
+    "episodes_per_task": 50,
+    "seeds": [
+      100000,
+      100049
+    ],
+    "action_steps": 50,
+    "ee_lpf_alpha": 0.45,
+    "controller": "same original IK",
+    "environment": "unchanged"
+  },
+  "execution_service": "rby1-ee-state34-fp32-study.service",
+  "comparison_note": "State34 without FP32 is not trained; comparisons with older state40 include observation and optimizer precision changes.",
+  "sources": {
+    "$HOME/Downloads/PC 설정_v1.1/RBY1_SmolVLA_상대위치/object_tracking/train_master_fp32.py": "602b97179aefc73abd2f52f7ae26fb8f578a805193135e28efcd1008a38d059b",
+    "$HOME/Downloads/PC 설정_v1.1/RBY1_SmolVLA_상대위치/object_tracking/run_ee_fp32_study.sh": "2c9fe86fd20b0be62cf45ee6398d64e3109270bc136ea34dbf9af25c4ad4d00d",
+    "$HOME/Downloads/PC 설정_v1.1/RBY1_SmolVLA_상대위치/object_tracking/eval_ee.py": "93027809508668f677f3fc75f8f6332c5b6104277d76b0880e980176996b362a",
+    "$HOME/Downloads/PC 설정_v1.1/RBY1_SmolVLA_상대위치/object_tracking/rby1-ee-state34-fp32-study.service": "b25dffe538659be7b7bcacbe51cc2b36cb6a7c12099dbea370ff55ce9444f756"
+  },
+  "started_at": "2026-12-06T16:01:58+09:00",
+  "checked_at": "2026-12-06T16:06:38.703911+09:00",
+  "initial_peak_vram_mib": 7204,
+  "master_fp32_tensors": 129,
+  "master_fp32_parameters": 96607440,
+  "verified_step": 100,
+  "verified_loss": 1.516,
+  "mean_update_seconds": 1.837,
+  "packaged_at": "2026-12-08T02:09:41.619277+09:00"
+}

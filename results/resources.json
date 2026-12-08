@@ -1,0 +1,65 @@
+{
+  "vram_measurement": "Peak sum of compute-process memory from nvidia-smi, MiB; includes simulator and policy where separate.",
+  "training": [
+    {
+      "file": "학습_VRAM_20261206_160204.csv",
+      "peak_compute_mib": 7214,
+      "peak_compute_gib": 7.044921875
+    }
+  ],
+  "evaluation": [
+    {
+      "file": "평가/T8/vram_20261207_151337.csv",
+      "peak_compute_mib": 4515,
+      "peak_compute_gib": 4.4091796875
+    },
+    {
+      "file": "평가/T9/vram_20261207_155802.csv",
+      "peak_compute_mib": 4695,
+      "peak_compute_gib": 4.5849609375
+    },
+    {
+      "file": "평가/T7/vram_20261207_050406.csv",
+      "peak_compute_mib": 4544,
+      "peak_compute_gib": 4.4375
+    },
+    {
+      "file": "평가/T1/vram_20261207_072357.csv",
+      "peak_compute_mib": 4677,
+      "peak_compute_gib": 4.5673828125
+    },
+    {
+      "file": "평가/T6/vram_20261207_145219.csv",
+      "peak_compute_mib": 4563,
+      "peak_compute_gib": 4.4560546875
+    },
+    {
+      "file": "평가/T5/vram_20261207_113838.csv",
+      "peak_compute_mib": 4416,
+      "peak_compute_gib": 4.3125
+    },
+    {
+      "file": "평가/T2/vram_20261207_080726.csv",
+      "peak_compute_mib": 4528,
+      "peak_compute_gib": 4.421875
+    },
+    {
+      "file": "평가/T4/vram_20261207_111338.csv",
+      "peak_compute_mib": 4515,
+      "peak_compute_gib": 4.4091796875
+    },
+    {
+      "file": "평가/T3/vram_20261207_090935.csv",
+      "peak_compute_mib": 4643,
+      "peak_compute_gib": 4.5341796875
+    },
+    {
+      "file": "평가/T10/vram_20261207_204413.csv",
+      "peak_compute_mib": 4784,
+      "peak_compute_gib": 4.671875
+    }
+  ],
+  "training_start_kst": "2026-12-06 16:02:17",
+  "training_last_step_kst": "2026-12-07 05:04:01",
+  "training_hours": 13.028888888888888
+}

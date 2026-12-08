@@ -1,0 +1,21 @@
+{
+  "episodes": 500,
+  "frames": 188466,
+  "old_state_dim": 40,
+  "new_state_dim": 34,
+  "action_dim": 20,
+  "reference": "robot base",
+  "removed_features": [
+    "first_grasp_dx_tcp_m",
+    "first_grasp_dy_tcp_m",
+    "first_grasp_dz_tcp_m",
+    "first_grasp_rotvec_x",
+    "first_grasp_rotvec_y",
+    "first_grasp_rotvec_z"
+  ],
+  "current_pose_fk_checks": 100,
+  "state_source": "measured joint/gripper positions; current EE from forward kinematics",
+  "goal_estimator_required": false,
+  "actions_and_other_columns_identical": true,
+  "videos_reused_by_symlink": true
+}

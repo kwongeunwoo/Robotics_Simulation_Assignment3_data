@@ -1,0 +1,34 @@
+{
+  "packages": {
+    "torch": "2.7.0+cu128",
+    "lerobot": "0.4.3",
+    "numpy": "1.26.0",
+    "scipy": "1.15.3",
+    "isaacsim": "5.1.0.0",
+    "lightwheel_sdk": "1.0.1",
+    "huggingface_hub": "0.35.3",
+    "safetensors": "0.8.0",
+    "pyarrow": "25.0.1"
+  },
+  "pinocchio_runtime": "4.1.0",
+  "repositories": {
+    "lightwheel_rby1_transfer": "6e869d5c95341c740e38fa8bebcc658bfaa6c64f",
+    "rby1-sim-isaac": "146bec3b6530df919bcda1b0e8a646fcbe6766bf",
+    "IsaacLab_RS": "e83a5d2f11ca1b5f03b690e1978479e620c500e2",
+    "lerobot": "0b067df57d21d3a02d6c511f1609172fa39ac29b"
+  },
+  "source_sha256": {
+    "RBY1_SmolVLA_상대위치/eval_relative.py": "1a810b02a17ae3640f26cd5dfc42f07778d14cc68cd192adfc5f5760a8ef0e74",
+    "RBY1_SmolVLA_상대위치/grasp_point.py": "38a3426ffb025348a24e92bbccc9826c9191dbc5f20fabd73e631eacdd75446b",
+    "RBY1_SmolVLA_상대위치/grasp_rotation.py": "68d237a52e0253fba1354c995c86bf7aed277e8e61b819a39a39beaa4304eb04",
+    "RBY1_SmolVLA_상대위치/prepare_dataset.py": "7e772f35eb069a2bb7b262953f644417574117877880c5b4a3ddaf7c9608394c",
+    "RBY1_SmolVLA_상대위치/object_tracking/ee_actions.py": "e7c677d1dbb10035d039e84098cddb21040345724cd9375ce36f0f800fb8a5ee",
+    "RBY1_SmolVLA_상대위치/object_tracking/eval_ee.py": "93027809508668f677f3fc75f8f6332c5b6104277d76b0880e980176996b362a",
+    "RBY1_SmolVLA_상대위치/object_tracking/prepare_ee_actions.py": "efafe206092ab93d9ca02736e260c748dcf1dd7301c6f62ff72b4a55e8bc073d",
+    "RBY1_SmolVLA_상대위치/object_tracking/prepare_ee_state.py": "f056cd3e5352d7fed738e020cc64b2e04e5a435407e60bee41f2a649de217125",
+    "RBY1_SmolVLA_상대위치/object_tracking/train_master_fp32.py": "602b97179aefc73abd2f52f7ae26fb8f578a805193135e28efcd1008a38d059b",
+    "RBY1_SmolVLA_행동묶음/eval_lowpass.py": "00835c3d2c7d263729a1c63d3d013888b4c303a1750dff0f57aa8b5858a2e2ff",
+    "RBY1_SmolVLA_행동묶음/eval_boundary_slew.py": "70c46ae702b78ef185252572d715185d8fbdc040934273c8191d1ba2c9b0b834"
+  },
+  "portability_edits": "Packaged copies only: RBY1_TRANSFER_ROOT override and relative artifact paths. Model weights and numerical data are unchanged."
+}
